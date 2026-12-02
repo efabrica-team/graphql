@@ -3,6 +3,7 @@
 ## [Unreleased]
 ### Added
 - Support for PHP 8.4 and PHP 8.5
+- Tests for error handling and additional response data in `WebonyxDriver` and for `UnionType`
 
 ### Fixed
 - PHP 8.4 compatibility: explicit nullable parameter types in `GraphQLException::__construct()` (implicit nullable is deprecated since PHP 8.4)
