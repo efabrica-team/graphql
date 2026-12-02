@@ -1,6 +1,9 @@
 # Changelog
 
 ## [Unreleased]
+### Added
+- Support for PHP 8.4 and PHP 8.5
+
 ### Fixed
 - PHP 8.4 compatibility: explicit nullable parameter types in `GraphQLException::__construct()` (implicit nullable is deprecated since PHP 8.4)
 
